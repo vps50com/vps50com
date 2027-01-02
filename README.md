@@ -4,10 +4,14 @@ Comparing VPS, web hosting, GPU cloud, proxy, VPN, servers, RDP and Usenet provi
 
 - Website: [vps50.com](https://vps50.com)
 - Technical guides: [vpsvote.site](https://vpsvote.site)
+- Proxy guides: [proxa.site](https://proxa.site/)
 - X: https://x.com/anilvps50 and https://x.com/vpsvote
 
 ## Latest guides for 2027
 
+- [How Proxy Rotation Works in 2027](https://proxa.site/guides/how-proxy-rotation-works-2027/) — proxa.site
+- [Residential vs Mobile Proxies in 2027](https://proxa.site/guides/residential-vs-mobile-proxies-2027/) — proxa.site
+- [Proxy Pricing Models Explained in 2027](https://proxa.site/guides/proxy-pricing-models-2027/) — proxa.site
 - [Datacenter vs Residential Proxy for Web Scraping in 2027: How to Choose (Guide)](https://vps50.com/guides/datacenter-vs-residential-proxy-web-scraping-2027) — vps50.com
 - [Best Dedicated Server for Game Servers in 2027: Low-Latency Guide](https://vps50.com/guides/best-dedicated-server-game-servers-low-latency-2027) — vps50.com
 - [Best GPU for Running a 70B LLM in 2027: Complete Guide](https://vps50.com/guides/best-gpu-for-running-70b-llm-2027) — vps50.com
